@@ -498,3 +498,4 @@ tr:target td{background:#FFF6DD}
 .top .bar{position:relative}
 .date-centre{position:absolute;left:50%;top:50%;transform:translate(-50%,-38%);font-family:var(--serif);font-size:17px;font-weight:600;color:var(--creme);letter-spacing:.02em;white-space:nowrap}
 @media (max-width:640px){.date-centre{position:static;transform:none;font-size:14px;margin-left:auto}}
+.date-cours{font-size:14px;color:var(--gris);margin:4px 0 0;padding-top:12px;border-top:1px solid var(--ligne)} .date-cours b{color:var(--encre)}
